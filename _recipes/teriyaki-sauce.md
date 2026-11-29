@@ -24,5 +24,5 @@ made: [2026-10-26]
 
 ## Notes
 - Makes about 1 1/4 cups.
-- Used in [Sheet Pan Teriyaki Tofu and Broccoli](sheet-pan-teriyaki-tofu-and-broccoli.md).
+- Used in [Sheet Pan Teriyaki Tofu and Broccoli](sheet-pan-teriyaki-tofu-and-broccoli.md) and [Teriyaki Ground Pork and Vegetables](teriyaki-ground-pork-and-vegetables.md).
 - 2026-10-26: Switched to cup measures (1/3 cup soy/water/maple, 1/4 cup vinegar) so it's easier to measure out.
