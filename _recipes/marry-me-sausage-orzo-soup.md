@@ -1,6 +1,7 @@
 ---
 title: Marry Me Sausage Orzo Soup
 tags: [main, pork, one-pot]
+source: https://www.allrecipes.com/marry-me-sausage-orzo-soup-recipe-8743943
 servings: 6
 time: 1 hr
 made: []
@@ -34,5 +35,5 @@ made: []
 7. Garnish with more Parmesan and basil before serving.
 
 ## Notes
-- Originally from Allrecipes, by Ita Mac Airt; developed by Amanda Holstein.
+- By Ita Mac Airt; developed by Amanda Holstein.
 - Per serving: about 801 calories, 29g protein, 49g carbs, 55g fat, and 2499mg sodium. Use low-sodium broth or cut the salt to bring the sodium down.
